@@ -478,3 +478,6 @@ python scripts/benchmark_filters.py
 
 # Author
 Jose M. Requena Plens, 2020 - 2026.
+## Notes & Modifications
+- Based on upstream open-source work from `ninoblumer/PyOctaveBand` and `jmrplens/phonometry` under the **GNU General Public License v3.0 (GPLv3)**.
+- GitHub README sign and local repository updates maintained by **Santo-git-glitch**.
